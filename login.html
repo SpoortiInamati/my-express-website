@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Insurance Policy Management</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#457b9d,#a8dadc);
+}
+
+.container{
+width:430px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+color:#1d3557;
+}
+
+p{
+text-align:center;
+margin-bottom:20px;
+color:gray;
+}
+
+input,select{
+width:100%;
+padding:14px;
+margin-top:14px;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:20px;
+background:#457b9d;
+color:white;
+border:none;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d3557;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Insurance Policy Management</h1>
+
+<p>Login as Agent or Customer</p>
+
+<form action="/login" method="GET">
+
+<input
+type="text"
+name="username"
+placeholder="Username"
+required>
+
+<input
+type="password"
+name="password"
+placeholder="Password"
+required>
+
+<select name="role">
+
+<option value="agent">Agent</option>
+
+<option value="customer">Customer</option>
+
+</select>
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
